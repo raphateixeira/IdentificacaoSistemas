@@ -10,8 +10,8 @@ filters:
   - quarto-tikz
 format:
   revealjs:
-    include-in-header: ../../_mathjax.html
-    theme: [simple, ../../TemaRTx.scss]
+    include-in-header: ../_mathjax.html
+    theme: [simple, ../TemaRTx.scss]
     self-contained: true
     transition: fade
     slide-number: true
@@ -421,4 +421,4 @@ Esta mesma lógica de projeto de PRBS e persistência de excitação aparece em:
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — PRBS aplicado à identificação do aeropêndulo.
 - [DeePC — Excitação persistente e Willems](https://raphateixeira.github.io/DeePC/Fundamentos/03ExcitacaoWillems.html) — a persistência de excitação reaparece como condição de posto no Lema de Willems, base do controle preditivo direto sobre dados.
 
-{{< include ../../_encerramento.qmd >}}
+{{< include ../_encerramento.qmd >}}

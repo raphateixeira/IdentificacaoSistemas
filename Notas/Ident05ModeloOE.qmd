@@ -10,8 +10,8 @@ filters:
   - quarto-tikz
 format:
   revealjs:
-    include-in-header: ../../_mathjax.html
-    theme: [simple, ../../TemaRTx.scss]
+    include-in-header: ../_mathjax.html
+    theme: [simple, ../TemaRTx.scss]
     self-contained: true
     transition: fade
     slide-number: true
@@ -432,4 +432,4 @@ Os dois ficam centrados no verdadeiro; o ARX, com a estrutura de ruído correta,
 
 **Próximos temas:** ARMAX e Box-Jenkins (modelos com dinâmica de ruído própria), variáveis instrumentais (outra forma de remover o viés do ARX), seleção de ordem.
 
-{{< include ../../_encerramento.qmd >}}
+{{< include ../_encerramento.qmd >}}

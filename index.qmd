@@ -1,0 +1,38 @@
+---
+pagetitle: "Identificação de Sistemas"
+---
+
+::: {.rtx-hero}
+[Fundamentos · Notas de estudo]{.rtx-eyebrow}
+
+# Identificação de Sistemas {.unnumbered .unlisted}
+
+Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX, OE e LIT; extensão para métodos regularizados.
+
+[Prof. Dr. Raphael Teixeira · UFPA, Campus de Tucuruí]{.rtx-meta}
+
+::: {.rtx-acoes}
+[GitHub](https://github.com/raphateixeira/IdentificacaoSistemas){.rtx-btn} [Notas de leitura](https://raphateixeira.github.io/Notas/){.rtx-btn}
+:::
+:::
+
+## Fontes (notas de leitura)
+
+* [Ljung — System Identification](https://raphateixeira.github.io/Notas/leituras/ljung-system-identification/)
+* [Pillonetto et al. — Regularized System Identification](https://raphateixeira.github.io/Notas/leituras/pillonetto-regularized-system-identification/)
+* [Brunton & Kutz — Data-Driven Science and Engineering](https://raphateixeira.github.io/Notas/leituras/brunton-kutz-data-driven/)
+
+## Notas
+
+* [Ajuste de reta](Notas/Ident01AjusteReta.qmd)
+* [Simulação de sistemas e sinais PRBS](Notas/Ident02SimulacaoPRBS.qmd)
+* [Modelos ARX por mínimos quadrados](Notas/Ident03ARXMinimosQuadrados.qmd)
+* [Identificação de um modelo LIT (notebook)](Notas/Ident04IdentificacaoLIT.ipynb)
+* [Modelo Output Error (OE) e comparação com o ARX](Notas/Ident05ModeloOE.qmd)
+
+## Material relacionado
+
+* [Controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/) — Koopman e SINDy usam estas notas como base
+* [DeePC](https://raphateixeira.github.io/DeePC/) — persistência de excitação e matrizes de Hankel
+
+**Outros fundamentos:** [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/).

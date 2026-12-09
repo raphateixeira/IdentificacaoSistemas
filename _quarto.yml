@@ -1,0 +1,57 @@
+# Configuração do projeto Quarto — IdentificacaoSistemas.
+# Fundamentos de Identificação de Sistemas; separado de Notas/fundamentos/identificacao-sistemas em 2026-12-09.
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - Notas/*.qmd
+    - Notas/*.ipynb
+
+execute:
+  freeze: auto
+
+website:
+  title: "Identificação de Sistemas"
+  description: "Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX, OE e LIT; extensão para métodos regularizados. — Prof. Dr. Raphael Teixeira (UFPA-CAMTUC-FEE)"
+  site-url: https://raphateixeira.github.io/IdentificacaoSistemas/
+  repo-url: https://github.com/raphateixeira/IdentificacaoSistemas
+  reader-mode: true
+  navbar:
+    background: "#FFFFFF"   # navbar branca (camada "Site" do TemaRTx.scss)
+    foreground: "#0F1B33"
+    title: "Identificação de Sistemas"
+    left:
+      - text: "Início"
+        href: https://raphateixeira.github.io/index.html
+      - text: "Identificação de Sistemas"
+        href: index.qmd
+    right:
+      - text: "Fundamentos"
+        menu:
+          - text: "Controle Digital"
+            href: https://raphateixeira.github.io/ControleDigital/
+          - text: "Controle Preditivo (MPC)"
+            href: https://raphateixeira.github.io/ControleMPC/
+          - text: "Resposta em Frequência"
+            href: https://raphateixeira.github.io/RespostaFrequencia/
+          - text: "---"
+          - text: "Notas (leituras e demais temas)"
+            href: https://raphateixeira.github.io/Notas/
+      - icon: github
+        href: https://github.com/raphateixeira/IdentificacaoSistemas
+        aria-label: Repositório no GitHub
+  page-footer:
+    border: false
+    center: "©2026 Prof. Dr. Raphael Teixeira — UFPA-CAMTUC-FEE"
+
+format:
+  html:
+    theme: [cosmo, TemaRTx.scss]
+    toc: true
+    toc-depth: 3
+    code-fold: false
+    code-copy: true
+    code-tools: true
+    fig-align: center
+    lang: pt-BR

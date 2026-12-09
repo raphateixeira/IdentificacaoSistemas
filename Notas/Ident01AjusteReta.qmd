@@ -8,8 +8,8 @@ editor:
   render-on-save: false
 format:
   revealjs:
-    include-in-header: ../../_mathjax.html
-    theme: [simple, ../../TemaRTx.scss]
+    include-in-header: ../_mathjax.html
+    theme: [simple, ../TemaRTx.scss]
     self-contained: true
     transition: fade
     slide-number: true
@@ -330,4 +330,4 @@ plt.grid(True, linestyle=':', alpha=0.6)
 plt.show()
 ```
 
-{{< include ../../_encerramento.qmd >}}
+{{< include ../_encerramento.qmd >}}

@@ -10,8 +10,8 @@ filters:
   - quarto-tikz
 format:
   revealjs:
-    include-in-header: ../../_mathjax.html
-    theme: [simple, ../../TemaRTx.scss]
+    include-in-header: ../_mathjax.html
+    theme: [simple, ../TemaRTx.scss]
     self-contained: true
     transition: fade
     slide-number: true
@@ -380,4 +380,4 @@ Este mesmo estimador (ARX por mínimos quadrados) aplicado a sistemas reais e ge
 - [Projeto-Aeropendulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — mesmo estimador aplicado ao aeropêndulo.
 - [SINDy](https://raphateixeira.github.io/SINDy/Notas/SINDyNota.html) e [Koopman](https://raphateixeira.github.io/Koopman/Notas/KoopmanNota.html) (DataDrivenControl) — o mesmo estimador de mínimos quadrados, generalizado para dinâmicas não lineares.
 
-{{< include ../../_encerramento.qmd >}}
+{{< include ../_encerramento.qmd >}}
