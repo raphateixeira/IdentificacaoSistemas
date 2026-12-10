@@ -32,7 +32,7 @@ Modelagem a partir de dados: mínimos quadrados, sinais PRBS, modelos ARX, OE e 
 
 ## Material relacionado
 
-* [Controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/) — Koopman e SINDy usam estas notas como base
+* [Controle baseado em dados](https://raphateixeira.github.io/Notas/#controle-dados) — Koopman e SINDy usam estas notas como base
 * [DeePC](https://raphateixeira.github.io/DeePC/) — persistência de excitação e matrizes de Hankel
 
-**Outros fundamentos:** [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/).
+**Outros fundamentos:** [Controle Digital](https://raphateixeira.github.io/ControleDigital/) · [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) · [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/) · [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/).

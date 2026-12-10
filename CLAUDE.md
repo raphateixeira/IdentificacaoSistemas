@@ -4,7 +4,7 @@
 Repositório público (`raphateixeira/IdentificacaoSistemas`, site <https://raphateixeira.github.io/IdentificacaoSistemas/>) com as notas de estudo (fundamentos teóricos,
 não pesquisa aplicada) de **Identificação de Sistemas**. Criado em 2026-12-09 a partir de `Notas/fundamentos/identificacao-sistemas/`
 com o histórico de commits (git filter-repo).
-Repositórios irmãos de Fundamentos: `IdentificacaoSistemas`, `ControleDigital`, `ControleMPC`, `RespostaFrequencia`. As notas de leitura dos livros
+Repositórios irmãos de Fundamentos: `IdentificacaoSistemas`, `ControleDigital`, `ControleMPC`, `RespostaFrequencia`, `ConversoresEnergia`. As notas de leitura dos livros
 (fontes destes temas) continuam no repositório `Notas` (`leituras/<autor>-<assunto>/`); links para elas são absolutos
 (`https://raphateixeira.github.io/Notas/leituras/...`).
 

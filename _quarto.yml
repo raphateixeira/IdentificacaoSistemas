@@ -35,8 +35,10 @@ website:
             href: https://raphateixeira.github.io/ControleMPC/
           - text: "Resposta em Frequência"
             href: https://raphateixeira.github.io/RespostaFrequencia/
+          - text: "Conversores de Energia"
+            href: https://raphateixeira.github.io/ConversoresEnergia/
           - text: "---"
-          - text: "Notas (leituras e demais temas)"
+          - text: "Notas (leituras de livros)"
             href: https://raphateixeira.github.io/Notas/
       - icon: github
         href: https://github.com/raphateixeira/IdentificacaoSistemas
